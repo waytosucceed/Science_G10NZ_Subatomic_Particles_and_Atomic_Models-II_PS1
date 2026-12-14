@@ -1,0 +1,92 @@
+{
+  "heading": "G10NZ_Subatomic particles and Atomic models (Parts: 2)",
+  "topics": [
+    {
+      "heading": "Subatomic particles and Atomic models (Parts: 2)",
+      "questions": [
+        
+        {
+          "questionNo": 1,
+          "section": "short",
+          "marks": 3,
+          "question": ["Name the force that:<ol><li>Attracts electrons to the nucleus: ______</li><li>Makes proton repel each other: ______</li><li>Holds protons together in the nucleus: ______</li></ol><b>Hint:</b> Strong nuclear force, Electrostatic attraction, Electrostatic repulsion"],
+          "input": ["","",""],
+          "answer": ["Electrostatic attraction","Electrostatic repulsion","Strong nuclear force"]
+        },
+        {
+          "questionNo": 2,
+          "section": "short",
+          "marks": 3,
+          "question": ["Observe the given diagram of an atom and write the names of the labelled parts A, B, C, D, and E.<br><img src = './assests/images/6.png' width = '30%' ><ol type='A'><li>______</li><li>______</li><li>______</li><li>______</li><li>______</li></ol><b>Hint:</b> Orbital, Electron, Proton, Nucleus, Neutron, Orbit"],
+          "input": ["","","","",""],
+          "answer": ["Electron","Proton","Neutron","Nucleus","Orbit"]
+        },
+        {
+          "questionNo": 3,
+          "section": "short",
+          "marks": 3,
+          "question": ["How do neutrons help to maintain the stability of the atomic nucleus?"],
+          "text_area": "",
+          "answer": ["Neutrons help to maintain the stability of the atomic nucleus through a powerful force known as the <b>strong nuclear force</b>, which acts only within the nucleus. This force is strong enough to overcome the repulsive force between the positively charged protons and prevent the nucleus from splitting apart."]
+        },
+        {
+          "questionNo": 4,
+          "section": "short",
+          "marks": 2,
+          "question": ["Is an atom really indivisible? <br>Explain your answer."],
+          "text_area": "",
+          "answer": ["No, atoms are not indivisible. From the experiments of J.J. Thomson, Rutherford, and James Chadwick, we know that atoms contain smaller particles. They are made up of electrons, protons, and neutrons, which are known as <b>subatomic particles</b>. This proves that atoms can be divided into smaller components."]
+        },
+        {
+          "questionNo": 5,
+          "section": "short",
+          "marks": 3,
+          "question": ["Describe the structure of an atom according to Rutherford’s atomic model?<br><img src = './assests/images/7.png' width = '30%' >"],
+          "text_area": "",
+          "answer": ["In 1911, based on the results of his alpha particle scattering experiment, Rutherford proposed a new atomic model, which is also known as the <b>Nuclear Model</b>. According to his model:<ol><li>An atom has a small, dense, positively charged center called the nucleus. It contains almost all the mass of the atom.</li><li>Electrons revolve around the nucleus in circular paths.</li><li>The total positive charge of the nucleus is equal to the total negative charge of the electrons. That is why an atom is electrically neutral.</li><li>The size of the nucleus is about 10<sup>5</sup> times smaller than the size of the atom.</li></ol>"]
+        },
+        {
+          "questionNo": 6,
+          "section": "short",
+          "marks": 2,
+          "question": ["What were the drawbacks of Rutherford’s atomic model?"],
+          "text_area": "",
+          "answer": ["<b>Limitations of Rutherford’s atomic model:</b> According to his model, electrons revolve around the nucleus in circular orbits. However, the revolution of an electron in a circular path is not expected to be stable, because any charged particle moving in a circular path should continuously lose energy in the form of radiation. If electrons continuously lost energy, they would move closer to the nucleus and eventually fall into it. But this does not actually happen, as we know that atoms are quite stable.<br>Therefore, Rutherford’s model could not explain the stability of atoms and had certain limitations."]
+        },
+        {
+          "questionNo": 7,
+          "section": "short",
+          "marks": 3,
+          "question": ["Explain the key postulates of Niels Bohr’s Atomic Model that helped to overcome the limitations of Rutherford’s Atomic Model.<br><img src = './assests/images/8.png' width = '30%' >"],
+          "text_area": "",
+          "answer": ["In 1913, to overcome the limitations of Rutherford’s Atomic Model, Danish physicist Niels Bohr proposed his atomic model, which is also known as the <b>Planetary Model</b> of the atom. According to his model:<ol><li>Electrons revolve around the nucleus in fixed circular paths called orbits or shells.</li><li>These orbits or shells are represented by the letters K, L, M, N,..... or by numbers n = 1, 2, 3, 4,....... respectively.</li><li>Each orbit has a fixed amount of energy, so electrons do not radiate or lose energy while revolving in these specific orbits. That is why atoms remain stable.</li><li>Because each orbit has a definite and fixed amount of energy, these orbits are also called stationary orbits or energy levels.</li></ol>"]
+        },
+          {
+          "questionNo": 8,
+          "section": "short",
+          "marks": 2,
+          "question": ["Explain how the electron cloud is different from orbitals in an atom.<br><img src = './assests/images/9.png' width = '30%' >"],
+          "text_area": "",
+          "answer": ["<b>Orbitals</b> are regions where the probability of finding an electron is highest. Together, these orbitals form the <b>electron cloud</b> around the nucleus. The electron cloud represents the region around the nucleus where electrons are most likely to be found."]
+        },
+        {
+          "questionNo": 9,
+          "section": "long",
+          "marks": 5,
+          "question": ["Describe the rules given by Bohr and Bury for the distribution of electrons in different orbits (shells) of an atom."],
+          "text_area": "",
+          "answer": ["In 1921, Bohr and Bury gave the following rules for the distribution of electrons into different orbits (shells) of an atom:<ol><li>The maximum number of electrons that can be present in an orbit is given by the formula: <b>2n<sup>2</sup></b><br>Where “n” = number of the orbit or energy level (shell)<br>Hence, the maximum number of electrons in different shells are as follows:<br>K-shell = 2 × 1<sup>2</sup> = 2 electrons<br>L-shell = 2 × 2<sup>2</sup> = 8 electrons<br>M-shell = 2 × 3<sup>2</sup> = 18 electrons<br>N-shell = 2 × 4<sup>2</sup> = 32 electrons</li><li>The outermost orbit of an atom can’t have more than 8 electrons, even if the 2n<sup>2</sup> rule allows more.</li><li>Electrons are not accommodated in a given orbit unless the inner orbits are completely filled. This means the orbits are filled in a stepwise manner.</li></ol><b>Note:</b> These rules can explain the arrangement of electrons only in atoms that have up to 20 electrons. They cannot explain the arrangement of electrons in atoms containing more than 20 electrons."]
+        },
+        {
+          "questionNo": 10,
+          "section": "long",
+          "marks": 5,
+          "question": ["Describe the discoveries of the electron, proton and neutron in a step by step manner. <br>For each particle give the name of the experiment, the scientist involved and the year."],
+          "text_area": "",
+          "answer": ["<ol><li> In 1897, J. J. Thomson discovered the first subatomic particle, the electron, through his cathode ray experiment. He found that electrons are negatively charged subatomic particles inside the atom.</li><li> After that, in 1919, Ernest Rutherford discovered another subatomic particle through his alpha particle bombardment of nitrogen experiment. In this experiment, he found that the nucleus of an atom is also made up of subatomic particles, which he named protons.<br>Each proton carries a positive charge equal in magnitude to the negative charge of an electron. Generally, we assume that the charge of an electron is -1, while that of a proton is +1. However, a proton has a mass about 1836 times greater than the mass of an electron.</li><li> After that, in 1932, James Chadwick discovered another subatomic particle through his beryllium plate experiment. In this experiment, he found that the nucleus of an atom not only contains positively charged protons but also neutral subatomic particles that carry no charge. These neutral particles were named neutrons.<br>Each neutron has no electrical charge but has a mass almost equal to that of a proton.</li></ol>Protons and Neutrons together are known as <b>nucleons</b> because both are present inside the nucleus."]
+        }
+
+      ]
+    }
+  ]
+}
